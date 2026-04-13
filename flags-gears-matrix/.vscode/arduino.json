@@ -1,0 +1,13 @@
+{
+    "sketch": "ws2812-ch340/ws2812-ch340.ino",
+    "port": "/dev/tty.wchusbserial142210",
+    "board": "arduino:avr:nano",
+    "output": "../build/ws2812-ch340",
+    "configuration": "cpu=atmega328",
+    "buildPreferences": [
+        [
+            "build.extra_flags",
+            "-DDATA_PIN=7 -DLED_COUNT=64 -DDEBUG_MODE=1"
+        ]
+    ]
+}
